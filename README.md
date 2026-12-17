@@ -3,185 +3,88 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tanya — Photographer</title>
+  <title>Tanya</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background-color: #ffffff;
       color: #1a1a1a;
-      line-height: 1.6;
     }
 
-       /* Full-Screen Hero Section */
+    /* Full-Screen Opening: Only Background Photo + Your Name in the Middle */
     .hero {
-      position: relative;
       height: 100vh;
       width: 100%;
-      background: linear-gradient(rgba(0, 0, 0, 0.32), rgba(0, 0, 0, 0.45)),
-                  url('https://github.com/user-attachments/assets/3d5a2e9d-6091-4062-841b-5a884761aa71') center/cover no-repeat;
+      background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+                  url('https://github.com') center/cover no-repeat;
       display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      color: #ffffff;
-      padding: 30px 40px;
-    }
-
-    /* Top Navigation */
-    nav {
-      display: flex;
-      justify-content: space-between;
+      justify-content: center;
       align-items: center;
-      max-width: 1200px;
-      width: 100%;
-      margin: 0 auto;
-    }
-    .logo {
-      font-size: 1.2rem;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      font-weight: 500;
-      color: #ffffff;
-      text-decoration: none;
-    }
-    .nav-links a {
-      color: #ffffff;
-      text-decoration: none;
-      margin-left: 28px;
-      font-size: 0.9rem;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      opacity: 0.9;
-    }
-    .nav-links a:hover { opacity: 1; text-decoration: underline; }
-
-    /* Center Hero Text & Button */
-    .hero-content {
       text-align: center;
-      max-width: 700px;
-      margin: 0 auto;
     }
-    .hero-content h1 {
-      font-size: clamp(2.2rem, 5vw, 3.8rem);
-      font-weight: 300;
-      letter-spacing: 2px;
-      margin-bottom: 14px;
-    }
-    .hero-content p {
-      font-size: 1.1rem;
-      font-weight: 300;
-      opacity: 0.92;
-      margin-bottom: 32px;
-    }
-    .btn {
-      display: inline-block;
-      padding: 14px 32px;
-      border: 1px solid #ffffff;
+    .hero h1 {
       color: #ffffff;
-      text-decoration: none;
-      font-size: 0.85rem;
-      letter-spacing: 2px;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 300;
+      letter-spacing: 6px;
       text-transform: uppercase;
-      transition: all 0.25s ease;
-    }
-    .btn:hover {
-      background-color: #ffffff;
-      color: #111111;
     }
 
-    .scroll-hint {
-      text-align: center;
-      font-size: 0.75rem;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      opacity: 0.75;
-    }
-
-    /* Curated Preview Section Below Hero */
-    .preview-section {
+    /* Scroll Down Gallery */
+    .gallery {
       max-width: 1100px;
-      margin: 90px auto;
-      padding: 0 24px;
-      text-align: center;
-    }
-    .preview-section h2 {
-      font-weight: 400;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      font-size: 1.3rem;
-      margin-bottom: 40px;
-    }
-    .preview-grid {
+      margin: 80px auto;
+      padding: 0 20px;
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 20px;
-      margin-bottom: 45px;
     }
-    .preview-grid img {
+    .gallery img {
       width: 100%;
-      height: 360px;
+      height: 380px;
       object-fit: cover;
       display: block;
     }
-    .btn-dark {
-      display: inline-block;
-      padding: 14px 32px;
-      border: 1px solid #1a1a1a;
-      color: #1a1a1a;
-      text-decoration: none;
-      font-size: 0.85rem;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      transition: all 0.25s ease;
-    }
-    .btn-dark:hover {
-      background-color: #1a1a1a;
-      color: #ffffff;
-    }
 
+    /* Minimal Contact Footer */
     footer {
       text-align: center;
-      padding: 40px 20px;
-      border-top: 1px solid #eeeeee;
-      color: #777777;
-      font-size: 0.85rem;
+      padding: 60px 20px;
+      font-size: 0.9rem;
+      color: #666666;
+    }
+    footer a {
+      color: #1a1a1a;
+      text-decoration: none;
+      margin: 0 12px;
+      border-bottom: 1px solid #1a1a1a;
+      padding-bottom: 2px;
     }
   </style>
 </head>
 <body>
 
+  <!-- Opening Screen -->
   <header class="hero">
-    <nav>
-      <a href="index.html" class="logo">Your Name</a>
-      <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="contact.html">Contact</a>
-      </div>
-    </nav>
-
-    <div class="hero-content">
-      <h1>Capturing Quiet Moments</h1>
-      <p>Natural light portrait &amp; lifestyle photographer based in Stockholm</p>
-      <a href="gallery.html" class="btn">Explore Gallery</a>
-    </div>
-
-    <div class="scroll-hint">Scroll ↓</div>
+    <h1>Tanya</h1>
   </header>
 
-  <section class="preview-section">
-    <h2>Selected Works</h2>
-    <div class="preview-grid">
-      <!-- Swap these 3 URLs with your own photo filenames -->
-      <img src="https://unsplash.com" alt="Selected photo 1" />
-      <img src="https://unsplash.com" alt="Selected photo 2" />
-      <img src="https://unsplash.com" alt="Selected photo 3" />
-    </div>
-    <a href="gallery.html" class="btn-dark">View Full Gallery</a>
-  </section>
+  <!-- Scroll Down Gallery -->
+  <main class="gallery">
+    <!-- Replace these 6 links with your own GitHub image URLs -->
+    <img src="https://unsplash.com" alt="Photo 1" />
+    <img src="https://unsplash.com" alt="Photo 2" />
+    <img src="https://unsplash.com" alt="Photo 3" />
+    <img src="https://unsplash.com" alt="Photo 4" />
+    <img src="https://unsplash.com" alt="Photo 5" />
+    <img src="https://unsplash.com" alt="Photo 6" />
+  </main>
 
+  <!-- Contact Links -->
   <footer>
-    <p>&copy; 2026 Tanya Photography</p>
+    <a href="mailto:your@email.com">Email</a>
+    <a href="https://instagram.com" target="_blank">Instagram</a>
   </footer>
 
 </body>
