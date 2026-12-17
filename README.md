@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Name — Photographer</title>
+  <title>Tanya — Photographer</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -13,14 +13,13 @@
       line-height: 1.6;
     }
 
-    /* Full-Screen Hero Section */
+       /* Full-Screen Hero Section */
     .hero {
       position: relative;
       height: 100vh;
       width: 100%;
-      /* Replace URL below with your best hero photo filename, e.g. url('hero.jpg') */
       background: linear-gradient(rgba(0, 0, 0, 0.32), rgba(0, 0, 0, 0.45)),
-                  url('https://unsplash.com') center/cover no-repeat;
+                  url('https://github.com/user-attachments/assets/3d5a2e9d-6091-4062-841b-5a884761aa71') center/cover no-repeat;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -182,7 +181,7 @@
   </section>
 
   <footer>
-    <p>&copy; 2026 Your Name Photography</p>
+    <p>&copy; 2026 Tanya Photography</p>
   </footer>
 
 </body>
